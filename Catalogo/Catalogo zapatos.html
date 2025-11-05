@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catálogo de Zapatos</title>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #f7f7f7;
+      margin: 0;
+      padding: 0;
+      color: #333;
+    }
+
+    header {
+      background: linear-gradient(90deg, #222, #444);
+      color: white;
+      text-align: center;
+      padding: 25px 10px;
+      font-size: 2em;
+      letter-spacing: 2px;
+    }
+
+    h2 {
+      text-align: center;
+      margin-top: 40px;
+      color: #222;
+      font-size: 1.8em;
+      border-bottom: 3px solid #f06292;
+      display: inline-block;
+      padding-bottom: 5px;
+    }
+
+    section {
+      max-width: 1200px;
+      margin: auto;
+      padding: 20px;
+    }
+
+    .catalogo {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+      padding: 20px 0;
+    }
+
+    .producto {
+      background-color: white;
+      border-radius: 12px;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+      overflow: hidden;
+      text-align: center;
+      position: relative;
+      transition: transform 0.3s;
+    }
+
+    .producto:hover {
+      transform: scale(1.03);
+    }
+
+    .producto img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+    }
+
+    /* TALLA (arriba derecha) */
+    .talla {
+      position: absolute;
+      top: 8px;
+      right: 10px;
+      background-color: rgba(240, 98, 146, 0.9);
+      color: white;
+      padding: 5px 10px;
+      border-radius: 8px;
+      font-size: 0.85em;
+      font-weight: bold;
+    }
+
+    /* PROMOCIÓN (centro) */
+    .promo {
+      font-weight: bold;
+      color: #e63946;
+      font-size: 1.1em;
+      background-color: #fff4a3;
+      display: inline-block;
+      padding: 6px 12px;
+      border-radius: 8px;
+      margin-top: 10px;
+    }
+
+    /* MODELO (abajo) */
+    .modelo {
+      margin-top: 10px;
+      font-size: 12px;
+      color: #333;
+      font-weight: bold;
+      text-align: left;
+    }
+
+    footer {
+      background: linear-gradient(90deg, #222, #444);
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 50px;
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+
+  <header>👟 Catálogo de Zapatos 👠</header>
+
+  <!-- SECCIÓN HOMBRES -->
+  <section>
+    <h2>Zapatos para Hombre</h2>
+
+    <div class="catalogo">
+      <div class="producto">
+        <span class="talla">Tallas: 27.5 y 29.5</span>
+        <img src="zapato1.jpg" alt="Zapato H1">
+        <p class="promo">PROMOCIÓN:<br>De $799.00 a $699.00</p>
+        <p class="modelo">Modelo<br>H1</p>
+      </div>
+
+      <div class="producto">
+        <span class="talla">Talla: 28</span>
+        <img src="zapato2.jpg" alt="Zapato H2">
+        <p class="promo">PROMOCIÓN:<br>De $899.00 a $749.00</p>
+        <p class="modelo">Modelo<br>H2</p>
+      </div>
+
+      <div class="producto">
+        <span class="talla">Talla: 30</span>
+        <img src="zapato3.jpg" alt="Zapato H4">
+        <p class="promo">PROMOCIÓN:<br>De $849.00 a $699.00</p>
+        <p class="modelo">Modelo<br>H4</p>
+      </div>
+
+      <div class="producto">
+        <span class="talla">Talla: 26</span>
+        <img src="zapato4.jpg" alt="Zapato H5">
+        <p class="promo">PROMOCIÓN:<br>De $899.00 a $749.00</p>
+        <p class="modelo">Modelo<br>H5</p>
+      </div>
+
+      <div class="producto">
+        <span class="talla">Talla: 25</span>
+        <img src="zapato5.jpg" alt="Zapato H6">
+        <p class="promo">PROMOCIÓN:<br>De $799.00 a $649.00</p>
+        <p class="modelo">Modelo<br>H6</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN MUJERES -->
+  <section>
+    <h2>Zapatos para Mujer</h2>
+
+    <div class="catalogo">
+      <div class="producto">
+        <span class="talla">Talla: 25.5</span>
+        <img src="zapato6.jpg" alt="Zapato Mujer 1">
+        <p class="promo">PROMOCIÓN:<br>De $799.00 a $689.00</p>
+        <p class="modelo">Modelo<br>M2</p>
+      </div>
+
+      <div class="producto">
+        <span class="talla">Talla: 26</span>
+        <img src="zapato7.jpg" alt="Zapato Mujer 2">
+        <p class="promo">PROMOCIÓN:<br>De $599.00 a $499.00</p>
+        <p class="modelo">Modelo<br>M3</p>
+      </div>
+
+      <div class="producto">
+        <span class="talla">Talla: 24</span>
+        <img src="zapato8.jpg" alt="Zapato Mujer 3">
+        <p class="promo">PROMOCIÓN:<br>De $599.00 a $499.00</p>
+        <p class="modelo">Modelo<br>M4</p>
+      </div>
+
+      <div class="producto">
+        <span class="talla">Talla: 25</span>
+        <img src="zapato9.jpg" alt="Zapato Mujer 4">
+        <p class="promo">PROMOCIÓN:<br>De $649.00 a $549.00</p>
+        <p class="modelo">Modelo<br>M5</p>
+      </div>
+
+      <div class="producto">
+        <span class="talla">Talla: 24.5, 6</span>
+        <img src="zapato10.jpg" alt="Zapato Mujer 5">
+        <p class="promo">PROMOCIÓN:<br>De $849.00 a $699.00</p>
+        <p class="modelo">Modelo<br>M6</p>
+      </div>
+
+      <div class="producto">
+        <span class="talla">Talla: 24.5, 25, 25.5</span>
+        <img src="zapato11.jpg" alt="Zapato Mujer 6">
+        <p class="promo">PROMOCIÓN:<br>De $649.00 a $499.00</p>
+        <p class="modelo">Modelo<br>M7</p>
+      </div>
+
+      <div class="producto">
+        <span class="talla">Talla: 26</span>
+        <img src="zapato12.jpg" alt="Zapato Mujer 7">
+        <p class="promo">PROMOCIÓN:<br>De $799.00 a $689.00</p>
+        <p class="modelo">Modelo<br>M8</p>
+      </div>
+
+      <div class="producto">
+        <span class="talla">Talla: 27</span>
+        <img src="zapato13.jpg" alt="Zapato Mujer 8">
+        <p class="promo">PROMOCIÓN:<br>De $749.00 a $699.00</p>
+        <p class="modelo">Modelo<br>M9</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 Catálogo de Zapatos – Distribuidora Cochongo
+  </footer>
+
+</body>
+</html>
